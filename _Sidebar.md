@@ -1,9 +1,9 @@
 <details>
-  <summary>Scripts
-</summary>
-  
-  ### Heading
-  1. Foo
+  <summary>Scripts</summary>
+ 
+  ### Ability
+  1. Buffs
+     * Baz
   2. Bar
      * Baz
      * Qux
