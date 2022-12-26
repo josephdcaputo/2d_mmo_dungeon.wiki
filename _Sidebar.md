@@ -1,7 +1,6 @@
 <details>
-<summary>Scripts
+<summary>Scripts</summary>
 - hello
 - yo
-</summary>
 </details>
 
