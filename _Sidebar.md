@@ -1,5 +1,5 @@
 <details>
-<summary>[Scripts](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Scripts)</summary>
+<summary>Scripts</summary>
 - hello
 </details>
 
