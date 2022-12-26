@@ -1,6 +1,6 @@
 <details>
 <summary>Scripts</summary>
-* hello
-* yo
+- hello
+- yo
 </details>
 
