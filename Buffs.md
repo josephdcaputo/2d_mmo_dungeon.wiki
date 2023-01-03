@@ -1,3 +1,7 @@
+# Sections
+
+1. [BuffEffect Interfaces](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#buffeffect-interfaces).
+
 # How To Create Buffs
 
 1. All Buffs are created in Unity. Right-Click > Create > HBCsystem > Buff. This will create a BuffScriptablObject for you to edit in the inspector  
