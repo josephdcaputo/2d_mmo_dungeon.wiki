@@ -1,6 +1,7 @@
 # Sections
 
 1. [BuffEffect Interfaces](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#buffeffect-interfaces).
+1. [How To Create Buffs](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#how-to-create-buffs).
 
 # How To Create Buffs
 
