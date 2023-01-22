@@ -1,15 +1,18 @@
 # Sections
 
-1. [BuffEffect Interfaces](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#buffeffect-interfaces).
 1. [How To Create Buffs](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#how-to-create-buffs).
+1. [BuffEffect Interfaces](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#buffeffect-interfaces).
 
 # How To Create Buffs
 
 1. All Buffs are created in Unity. Right-Click > Create > HBCsystem > Buff. This will create a BuffScriptablObject for you to edit in the inspector  
 2. Give the new file a name. Click on the file and edit the values in the inspector  
 ![image](https://user-images.githubusercontent.com/78826905/210455852-52c59d02-2d79-49e8-a99d-ec8356e8f271.png)
-3. After editing the values, you add the desired BuffEffects to the list by pressing the + at the bottom right of the Buff Effect List. Then select the Buff Effect you want. You can add as many BuffEffect as you want, but only one of each type of effect, i.e., only one Stun effect.
+3. After editing the values, you add the desired BuffEffects to the list by pressing the + at the bottom right of the Buff Effect List. Then select the Buff Effect you want. You can add as many BuffEffects as you want.
 4. The Buff can then be added to any Ability_V2
+
+# Buff Class
+The Buff class stores the instance data of a buff like remaining time, last tick, and target. It also maintains a reference to a BuffScriptableObject which it uses to get the name, tick rate, and duration of the buff. It is in charge of **WHEN** a buff starts, ticks, ends, and injects the target into the BuffScriptableObject.
 
 # BuffEffect Interfaces
 Each BuffEffect will operate on values defined by an interface. The Stun BuffEffect operates on IStun values:
