@@ -1,6 +1,7 @@
 # Sections
 
 1. [How To Create Buffs](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#how-to-create-buffs).
+1. [General Overview](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#general-overview)
 1. [BuffEffect Interfaces](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#buffeffect-interfaces).
 1. [Buff Class](https://github.com/josephdcaputo/2d_mmo_dungeon/wiki/Buffs#buff-class).
 
@@ -14,6 +15,7 @@
 
 # General Overview
 The BuffHandler or other container stores a list of buffs. Each buff maintains a reference to a single BuffScriptableObject. Buffs can reference the same BuffScriptableObject and often will. The BuffScriptableObject stores a list of BuffEffects which define how the buff is applied through various interfaces.
+![Buff System drawio](https://user-images.githubusercontent.com/78826905/213934166-67c1e0d9-b5a4-4711-8332-ab4e4080aaf4.png)
 
 # Buff Class
 The Buff class stores the instance data of a buff like remaining time, last tick, and target. It also maintains a reference to a BuffScriptableObject which it uses to get the name, tick rate, and duration of the buff. It is in charge of **WHEN** a buff starts, ticks, ends, and injects the target into the BuffScriptableObject.
