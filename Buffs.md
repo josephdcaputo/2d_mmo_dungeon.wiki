@@ -15,7 +15,7 @@
 
 # General Overview
 The BuffHandler or other container stores a list of buffs. Each buff maintains a reference to a single BuffScriptableObject. Buffs on different BuffHandlers can reference the same BuffScriptableObject and often will. The BuffScriptableObject stores a list of BuffEffects which define how the buff is applied through various interfaces.
-![Buff System drawio](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1x_ETsnToP5I1QOe_dGSwAanB2v0x85YA)
+![Buff System drawio(1)](https://user-images.githubusercontent.com/78826905/215292169-e4a0aa26-c97d-4ac7-a719-20596d4a3c40.png)
 
 # Buff Class
 The Buff class stores the instance data of a buff like remaining time, last tick, and target. It also maintains a reference to a BuffScriptableObject which it uses to get the name, tick rate, and duration of the buff. It is in charge of **WHEN** a buff starts, ticks, ends, and injects the target into the BuffScriptableObject.
