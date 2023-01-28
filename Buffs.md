@@ -14,7 +14,7 @@
 4. The Buff can then be added to any Ability_V2
 
 # General Overview
-The BuffHandler or other container stores a list of buffs. Each buff maintains a reference to a single BuffScriptableObject. Buffs can reference the same BuffScriptableObject and often will. The BuffScriptableObject stores a list of BuffEffects which define how the buff is applied through various interfaces.
+The BuffHandler or other container stores a list of buffs. Each buff maintains a reference to a single BuffScriptableObject. Buffs on different BuffHandlers can reference the same BuffScriptableObject and often will. The BuffScriptableObject stores a list of BuffEffects which define how the buff is applied through various interfaces.
 ![Buff System drawio](https://user-images.githubusercontent.com/78826905/213934166-67c1e0d9-b5a4-4711-8332-ab4e4080aaf4.png)
 
 # Buff Class
